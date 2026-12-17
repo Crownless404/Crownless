@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Nightmare
+# 👋 Hi, I’m Crownless
 
 ## About Me
 - 👀 I’m interested in everything that can be broken down into logical statements and equations.
